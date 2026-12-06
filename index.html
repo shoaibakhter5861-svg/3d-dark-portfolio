@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050816">
+  <meta name="description" content="SK Shoaib Akhater Quadri - Software Developer Portfolio. Explore my projects, skills and experience.">
+  <title>Shoaib | 3D Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">S<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>INITIALIZING PORTFOLIO...</p>
+  </div>
+
+  <div class="background-grid"></div>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <div class="particles" id="particles"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">SK<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="assets/resume.pdf" download class="nav-resume">Download CV ↗</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="pulse-dot"></span>
+          Available for opportunities
+        </div>
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1>
+          SK SHOAIB<br>
+          <span class="gradient-text">AKHATER QUADRI</span>
+        </h1>
+
+        <h2 class="hero-role">
+          I'm a <span id="typedText"></span><span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+          MCA Graduate & aspiring Software Developer passionate about
+          creating modern web applications, solving problems and
+          transforming ideas into digital experiences.
+        </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+           Explore Projects <span>↗</span>
+        </a>
+
+  <a href="#contact" class="btn btn-outline">
+    Let's Connect
+  </a>
+
+  <a href="assets/resume.pdf"
+     download="SK_Shoaib_Akhater_Quadri_Resume.pdf"
+     class="btn btn-resume">
+    ↓ Download Resume
+  </a>
+  </div>
+
+        <div class="social-links">
+          <a href="https://github.com/shoaibakhter5861-svg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/shoaib-akhter-b04a1b324" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:shoaibakhter5861@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="scene" id="scene">
+          <div class="scene-ring ring-one"></div>
+          <div class="scene-ring ring-two"></div>
+          <div class="scene-ring ring-three"></div>
+
+          <div class="developer-card" id="developerCard">
+            <div class="card-top">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="card-label">DEVELOPER.exe</span>
+            </div>
+
+            <div class="avatar">
+              <img src="assets/profile.jpg" alt="Shoaib Profile Photo">
+            </div>
+
+            <h3>SOFTWARE<br>DEVELOPER</h3>
+            <p>Building the future with code.</p>
+
+            <div class="code-lines">
+              <div><span>01</span> <b>const</b> developer = "Shoaib";</div>
+              <div><span>02</span> <b>let</b> passion = "Coding";</div>
+              <div><span>03</span> <b>return</b> "Innovation";</div>
+            </div>
+
+            <div class="card-bottom">
+              <span>STATUS: ONLINE</span>
+              <span class="status-light"></span>
+            </div>
+          </div>
+
+          <div class="float-tag tag-java">Java</div>
+          <div class="float-tag tag-js">JavaScript</div>
+          <div class="float-tag tag-react">React</div>
+          <div class="float-tag tag-code">{"</>"}</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / ABOUT</span>
+        <h2>Get to know <span class="gradient-text">me.</span></h2>
+        <p>A little about my journey and passion for technology.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">👨‍💻</div>
+          <h3>Who Am I?</h3>
+          <p>
+            I'm SK Shoaib Akhater Quadri, an MCA graduate from Bhadrak
+            Autonomous College, Odisha. I enjoy developing software
+            solutions and building user-friendly digital experiences.
+          </p>
+          <p>
+            My interests include Java development, frontend engineering,
+            databases and continuously learning new technologies.
+          </p>
+        </div>
+
+        <div class="about-details reveal">
+          <div class="detail-card glass-card">
+            <span class="detail-icon">🎓</span>
+            <div>
+              <small>EDUCATION</small>
+              <h3>Master of Computer Applications</h3>
+              <p>2024 – 2026</p>
+            </div>
+          </div>
+
+          <div class="detail-card glass-card">
+            <span class="detail-icon">📍</span>
+            <div>
+              <small>LOCATION</small>
+              <h3>Bhadrak, Odisha, India</h3>
+              <p>Open to opportunities</p>
+            </div>
+          </div>
+
+          <div class="detail-card glass-card">
+            <span class="detail-icon">💡</span>
+            <div>
+              <small>CAREER INTEREST</small>
+              <h3>Software / Java Developer</h3>
+              <p>Software Engineering</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-number">02 / TECH STACK</span>
+        <h2>My technical <span class="gradient-text">arsenal.</span></h2>
+        <p>Technologies and tools I use to build applications.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">☕</div>
+          <h3>Programming</h3>
+          <div class="skill-tags">
+            <span>Java</span><span>Python</span><span>C</span><span>C++</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">🌐</div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">⚛️</div>
+          <h3>Frameworks</h3>
+          <div class="skill-tags">
+            <span>React.js</span><span>Node.js</span><span>Express.js</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">🗄️</div>
+          <h3>Database</h3>
+          <div class="skill-tags">
+            <span>SQL</span><span>MySQL</span><span>MongoDB</span><span>Supabase</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">🛠️</div>
+          <h3>Developer Tools</h3>
+          <div class="skill-tags">
+            <span>VS Code</span><span>IntelliJ IDEA</span><span>Git</span><span>GitHub</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass-card reveal">
+          <div class="skill-symbol">🧠</div>
+          <h3>Core Concepts</h3>
+          <div class="skill-tags">
+            <span>OOP</span><span>SDLC</span><span>Debugging</span><span>Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-number">03 / MY WORK</span>
+        <h2>Featured <span class="gradient-text">projects.</span></h2>
+        <p>Some of the applications I've worked on.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual portfolio-visual">
+            <span class="project-emoji">🌌</span>
+            <span class="visual-label">PORTFOLIO / 01</span>
+          </div>
+          <div class="project-content">
+            <span class="project-category">WEB DEVELOPMENT</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio showcasing my skills, projects, education and professional profile.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/shoaibakhter5861-svg" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Profile ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual pomodoro-visual">
+            <span class="project-emoji">⏱️</span>
+            <span class="visual-label">PRODUCTIVITY / 02</span>
+          </div>
+          <div class="project-content">
+            <span class="project-category">PRODUCTIVITY APP</span>
+            <h3>Pomodoro Timer & Task Manager</h3>
+            <p>A browser-based productivity tool with timer modes, task management and persistent local storage.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/shoaibakhter5861-svg/pomodoro-task-manager" target="_blank" rel="noopener noreferrer" class="project-link"> GitHub Profile ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual people-visual">
+            <span class="project-emoji">👥</span>
+            <span class="visual-label">MANAGEMENT / 03</span>
+          </div>
+          <div class="project-content">
+            <span class="project-category">MANAGEMENT SYSTEM</span>
+            <h3>PeopleDesk – Employee Management</h3>
+            <p>An employee management application with login, dashboard, employee records and attendance management.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/shoaibakhter5861-svg" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Profile ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual face-visual">
+            <span class="project-emoji">🔍</span>
+            <span class="visual-label">COMPUTER VISION / 04</span>
+          </div>
+          <div class="project-content">
+            <span class="project-category">COMPUTER VISION</span>
+            <h3>Face Recognition System</h3>
+            <p>A face recognition project. Implementation details and technology information can be added here.</p>
+            <div class="project-tech"><span>Python</span><span>Face Recognition</span></div>
+            <a href="https://github.com/shoaibakhter5861-svg" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Profile ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <span class="section-number">04 / GET IN TOUCH</span>
+        <h2>Let's build something <span class="gradient-text">great.</span></h2>
+        <p>Have an opportunity or idea? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info glass-card reveal">
+          <h3>Contact Information</h3>
+          <p>Feel free to reach out for job opportunities, collaborations or project discussions.</p>
+
+          <a href="mailto:shoaibakhater3300@gmail.com" class="contact-item">
+            <span>✉</span>
+            <div><small>EMAIL</small><strong>shoaibakhter5861@gmail.com</strong></div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/shoaib-akhter-b04a1b324" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span>in</span>
+            <div><small>LINKEDIN</small><strong>Connect professionally</strong></div>
+          </a>
+
+          <a href="https://github.com/shoaibakhter5861-svg" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span>⌘</span>
+            <div><small>GITHUB</small><strong>Explore my code</strong></div>
+          </a>
+        </div>
+
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <h3>Send a Message</h3>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+          <button class="btn btn-primary submit-btn" type="submit">Send Message ↗</button>
+          <p class="form-note" id="formNote">Your email app will open to send the message.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">SK<span>.</span></a>
+    <p>Designed & Built by <strong>SK Shoaib Akhater Quadri</strong></p>
+    <p class="copyright">© <span id="year"></span> All rights reserved.</p>
+  </footer>
+
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
